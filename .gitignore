@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+*.pylint.d
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Pytest / cache
+.pytest_cache/
+*.log
+
+# Allure results
+allure-results/
+allure-report/
+
+# Playwright artifacts
+playwright-report/
+playwright/.cache/
+
+# Docker
+*.pid
+*.sock
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

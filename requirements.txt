@@ -1,0 +1,5 @@
+allure-python-commons
+pytest
+playwright
+pytest-playwright
+allure-pytest
